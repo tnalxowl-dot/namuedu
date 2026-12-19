@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://namuedu.kr/sitemap.xml
